@@ -1,0 +1,54 @@
+name: Build web
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "**.gd"
+      - "**.tscn"
+      - "**.json"
+      - "project.godot"
+      - "export_presets.cfg"
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container:
+      image: barichello/godot-ci:4.3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup templates
+        run: |
+          mkdir -p ~/.local/share/godot/export_templates
+          cp -r /root/.local/share/godot/export_templates/* ~/.local/share/godot/export_templates/ 2>/dev/null || true
+          cp -r /root/.local/share/godot/templates/* ~/.local/share/godot/export_templates/ 2>/dev/null || true
+          ls ~/.local/share/godot/export_templates
+      - name: Import
+        run: godot --headless --import || true
+      - name: Export web
+        run: |
+          mkdir -p build/web
+          godot --headless --export-release "Web" build/web/index.html
+          ls -la build/web
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: build/web
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,8 @@
+.godot/
+.import/
+*.translation
+*.apk
+*.aab
+*.ipa
+android/
+.DS_Store

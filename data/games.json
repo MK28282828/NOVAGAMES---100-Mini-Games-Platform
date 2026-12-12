@@ -1,0 +1,902 @@
+[
+ {
+  "id": "nova_snake",
+  "number": 1,
+  "category": "arcade",
+  "name_tr": "Nova Yılan",
+  "name_en": "Nova Snake",
+  "in_v1": true,
+  "scene": "res://games/nova_snake/nova_snake.tscn"
+ },
+ {
+  "id": "memory_match",
+  "number": 2,
+  "category": "puzzle",
+  "name_tr": "Hafıza Eşleştirme",
+  "name_en": "Memory Match",
+  "in_v1": true,
+  "scene": "res://games/memory_match/memory_match.tscn"
+ },
+ {
+  "id": "reflex_hunt",
+  "number": 3,
+  "category": "reflex",
+  "name_tr": "Refleks Avı",
+  "name_en": "Reflex Hunt",
+  "in_v1": true,
+  "scene": "res://games/reflex_hunt/reflex_hunt.tscn"
+ },
+ {
+  "id": "nova_2048",
+  "number": 4,
+  "category": "strategy",
+  "name_tr": "Nova 2048",
+  "name_en": "Nova 2048",
+  "in_v1": true,
+  "scene": "res://games/nova_2048/nova_2048.tscn"
+ },
+ {
+  "id": "space_dodge",
+  "number": 5,
+  "category": "arcade",
+  "name_tr": "Uzay Kaçışı",
+  "name_en": "Space Dodge",
+  "in_v1": true,
+  "scene": "res://games/space_dodge/space_dodge.tscn"
+ },
+ {
+  "id": "game_006",
+  "number": 6,
+  "category": "arcade",
+  "name_tr": "Oyun 006",
+  "name_en": "Game 006",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_007",
+  "number": 7,
+  "category": "puzzle",
+  "name_tr": "Oyun 007",
+  "name_en": "Game 007",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_008",
+  "number": 8,
+  "category": "reflex",
+  "name_tr": "Oyun 008",
+  "name_en": "Game 008",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_009",
+  "number": 9,
+  "category": "strategy",
+  "name_tr": "Oyun 009",
+  "name_en": "Game 009",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_010",
+  "number": 10,
+  "category": "casual",
+  "name_tr": "Oyun 010",
+  "name_en": "Game 010",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_011",
+  "number": 11,
+  "category": "arcade",
+  "name_tr": "Oyun 011",
+  "name_en": "Game 011",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_012",
+  "number": 12,
+  "category": "puzzle",
+  "name_tr": "Oyun 012",
+  "name_en": "Game 012",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_013",
+  "number": 13,
+  "category": "reflex",
+  "name_tr": "Oyun 013",
+  "name_en": "Game 013",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_014",
+  "number": 14,
+  "category": "strategy",
+  "name_tr": "Oyun 014",
+  "name_en": "Game 014",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_015",
+  "number": 15,
+  "category": "casual",
+  "name_tr": "Oyun 015",
+  "name_en": "Game 015",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_016",
+  "number": 16,
+  "category": "arcade",
+  "name_tr": "Oyun 016",
+  "name_en": "Game 016",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_017",
+  "number": 17,
+  "category": "puzzle",
+  "name_tr": "Oyun 017",
+  "name_en": "Game 017",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_018",
+  "number": 18,
+  "category": "reflex",
+  "name_tr": "Oyun 018",
+  "name_en": "Game 018",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_019",
+  "number": 19,
+  "category": "strategy",
+  "name_tr": "Oyun 019",
+  "name_en": "Game 019",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_020",
+  "number": 20,
+  "category": "casual",
+  "name_tr": "Oyun 020",
+  "name_en": "Game 020",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_021",
+  "number": 21,
+  "category": "arcade",
+  "name_tr": "Oyun 021",
+  "name_en": "Game 021",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_022",
+  "number": 22,
+  "category": "puzzle",
+  "name_tr": "Oyun 022",
+  "name_en": "Game 022",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_023",
+  "number": 23,
+  "category": "reflex",
+  "name_tr": "Oyun 023",
+  "name_en": "Game 023",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_024",
+  "number": 24,
+  "category": "strategy",
+  "name_tr": "Oyun 024",
+  "name_en": "Game 024",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_025",
+  "number": 25,
+  "category": "casual",
+  "name_tr": "Oyun 025",
+  "name_en": "Game 025",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_026",
+  "number": 26,
+  "category": "arcade",
+  "name_tr": "Oyun 026",
+  "name_en": "Game 026",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_027",
+  "number": 27,
+  "category": "puzzle",
+  "name_tr": "Oyun 027",
+  "name_en": "Game 027",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_028",
+  "number": 28,
+  "category": "reflex",
+  "name_tr": "Oyun 028",
+  "name_en": "Game 028",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_029",
+  "number": 29,
+  "category": "strategy",
+  "name_tr": "Oyun 029",
+  "name_en": "Game 029",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_030",
+  "number": 30,
+  "category": "casual",
+  "name_tr": "Oyun 030",
+  "name_en": "Game 030",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_031",
+  "number": 31,
+  "category": "arcade",
+  "name_tr": "Oyun 031",
+  "name_en": "Game 031",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_032",
+  "number": 32,
+  "category": "puzzle",
+  "name_tr": "Oyun 032",
+  "name_en": "Game 032",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_033",
+  "number": 33,
+  "category": "reflex",
+  "name_tr": "Oyun 033",
+  "name_en": "Game 033",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_034",
+  "number": 34,
+  "category": "strategy",
+  "name_tr": "Oyun 034",
+  "name_en": "Game 034",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_035",
+  "number": 35,
+  "category": "casual",
+  "name_tr": "Oyun 035",
+  "name_en": "Game 035",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_036",
+  "number": 36,
+  "category": "arcade",
+  "name_tr": "Oyun 036",
+  "name_en": "Game 036",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_037",
+  "number": 37,
+  "category": "puzzle",
+  "name_tr": "Oyun 037",
+  "name_en": "Game 037",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_038",
+  "number": 38,
+  "category": "reflex",
+  "name_tr": "Oyun 038",
+  "name_en": "Game 038",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_039",
+  "number": 39,
+  "category": "strategy",
+  "name_tr": "Oyun 039",
+  "name_en": "Game 039",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_040",
+  "number": 40,
+  "category": "casual",
+  "name_tr": "Oyun 040",
+  "name_en": "Game 040",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_041",
+  "number": 41,
+  "category": "arcade",
+  "name_tr": "Oyun 041",
+  "name_en": "Game 041",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_042",
+  "number": 42,
+  "category": "puzzle",
+  "name_tr": "Oyun 042",
+  "name_en": "Game 042",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_043",
+  "number": 43,
+  "category": "reflex",
+  "name_tr": "Oyun 043",
+  "name_en": "Game 043",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_044",
+  "number": 44,
+  "category": "strategy",
+  "name_tr": "Oyun 044",
+  "name_en": "Game 044",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_045",
+  "number": 45,
+  "category": "casual",
+  "name_tr": "Oyun 045",
+  "name_en": "Game 045",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_046",
+  "number": 46,
+  "category": "arcade",
+  "name_tr": "Oyun 046",
+  "name_en": "Game 046",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_047",
+  "number": 47,
+  "category": "puzzle",
+  "name_tr": "Oyun 047",
+  "name_en": "Game 047",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_048",
+  "number": 48,
+  "category": "reflex",
+  "name_tr": "Oyun 048",
+  "name_en": "Game 048",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_049",
+  "number": 49,
+  "category": "strategy",
+  "name_tr": "Oyun 049",
+  "name_en": "Game 049",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_050",
+  "number": 50,
+  "category": "casual",
+  "name_tr": "Oyun 050",
+  "name_en": "Game 050",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_051",
+  "number": 51,
+  "category": "arcade",
+  "name_tr": "Oyun 051",
+  "name_en": "Game 051",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_052",
+  "number": 52,
+  "category": "puzzle",
+  "name_tr": "Oyun 052",
+  "name_en": "Game 052",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_053",
+  "number": 53,
+  "category": "reflex",
+  "name_tr": "Oyun 053",
+  "name_en": "Game 053",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_054",
+  "number": 54,
+  "category": "strategy",
+  "name_tr": "Oyun 054",
+  "name_en": "Game 054",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_055",
+  "number": 55,
+  "category": "casual",
+  "name_tr": "Oyun 055",
+  "name_en": "Game 055",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_056",
+  "number": 56,
+  "category": "arcade",
+  "name_tr": "Oyun 056",
+  "name_en": "Game 056",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_057",
+  "number": 57,
+  "category": "puzzle",
+  "name_tr": "Oyun 057",
+  "name_en": "Game 057",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_058",
+  "number": 58,
+  "category": "reflex",
+  "name_tr": "Oyun 058",
+  "name_en": "Game 058",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_059",
+  "number": 59,
+  "category": "strategy",
+  "name_tr": "Oyun 059",
+  "name_en": "Game 059",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_060",
+  "number": 60,
+  "category": "casual",
+  "name_tr": "Oyun 060",
+  "name_en": "Game 060",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_061",
+  "number": 61,
+  "category": "arcade",
+  "name_tr": "Oyun 061",
+  "name_en": "Game 061",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_062",
+  "number": 62,
+  "category": "puzzle",
+  "name_tr": "Oyun 062",
+  "name_en": "Game 062",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_063",
+  "number": 63,
+  "category": "reflex",
+  "name_tr": "Oyun 063",
+  "name_en": "Game 063",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_064",
+  "number": 64,
+  "category": "strategy",
+  "name_tr": "Oyun 064",
+  "name_en": "Game 064",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_065",
+  "number": 65,
+  "category": "casual",
+  "name_tr": "Oyun 065",
+  "name_en": "Game 065",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_066",
+  "number": 66,
+  "category": "arcade",
+  "name_tr": "Oyun 066",
+  "name_en": "Game 066",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_067",
+  "number": 67,
+  "category": "puzzle",
+  "name_tr": "Oyun 067",
+  "name_en": "Game 067",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_068",
+  "number": 68,
+  "category": "reflex",
+  "name_tr": "Oyun 068",
+  "name_en": "Game 068",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_069",
+  "number": 69,
+  "category": "strategy",
+  "name_tr": "Oyun 069",
+  "name_en": "Game 069",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_070",
+  "number": 70,
+  "category": "casual",
+  "name_tr": "Oyun 070",
+  "name_en": "Game 070",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_071",
+  "number": 71,
+  "category": "arcade",
+  "name_tr": "Oyun 071",
+  "name_en": "Game 071",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_072",
+  "number": 72,
+  "category": "puzzle",
+  "name_tr": "Oyun 072",
+  "name_en": "Game 072",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_073",
+  "number": 73,
+  "category": "reflex",
+  "name_tr": "Oyun 073",
+  "name_en": "Game 073",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_074",
+  "number": 74,
+  "category": "strategy",
+  "name_tr": "Oyun 074",
+  "name_en": "Game 074",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_075",
+  "number": 75,
+  "category": "casual",
+  "name_tr": "Oyun 075",
+  "name_en": "Game 075",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_076",
+  "number": 76,
+  "category": "arcade",
+  "name_tr": "Oyun 076",
+  "name_en": "Game 076",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_077",
+  "number": 77,
+  "category": "puzzle",
+  "name_tr": "Oyun 077",
+  "name_en": "Game 077",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_078",
+  "number": 78,
+  "category": "reflex",
+  "name_tr": "Oyun 078",
+  "name_en": "Game 078",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_079",
+  "number": 79,
+  "category": "strategy",
+  "name_tr": "Oyun 079",
+  "name_en": "Game 079",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_080",
+  "number": 80,
+  "category": "casual",
+  "name_tr": "Oyun 080",
+  "name_en": "Game 080",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_081",
+  "number": 81,
+  "category": "arcade",
+  "name_tr": "Oyun 081",
+  "name_en": "Game 081",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_082",
+  "number": 82,
+  "category": "puzzle",
+  "name_tr": "Oyun 082",
+  "name_en": "Game 082",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_083",
+  "number": 83,
+  "category": "reflex",
+  "name_tr": "Oyun 083",
+  "name_en": "Game 083",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_084",
+  "number": 84,
+  "category": "strategy",
+  "name_tr": "Oyun 084",
+  "name_en": "Game 084",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_085",
+  "number": 85,
+  "category": "casual",
+  "name_tr": "Oyun 085",
+  "name_en": "Game 085",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_086",
+  "number": 86,
+  "category": "arcade",
+  "name_tr": "Oyun 086",
+  "name_en": "Game 086",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_087",
+  "number": 87,
+  "category": "puzzle",
+  "name_tr": "Oyun 087",
+  "name_en": "Game 087",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_088",
+  "number": 88,
+  "category": "reflex",
+  "name_tr": "Oyun 088",
+  "name_en": "Game 088",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_089",
+  "number": 89,
+  "category": "strategy",
+  "name_tr": "Oyun 089",
+  "name_en": "Game 089",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_090",
+  "number": 90,
+  "category": "casual",
+  "name_tr": "Oyun 090",
+  "name_en": "Game 090",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_091",
+  "number": 91,
+  "category": "arcade",
+  "name_tr": "Oyun 091",
+  "name_en": "Game 091",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_092",
+  "number": 92,
+  "category": "puzzle",
+  "name_tr": "Oyun 092",
+  "name_en": "Game 092",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_093",
+  "number": 93,
+  "category": "reflex",
+  "name_tr": "Oyun 093",
+  "name_en": "Game 093",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_094",
+  "number": 94,
+  "category": "strategy",
+  "name_tr": "Oyun 094",
+  "name_en": "Game 094",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_095",
+  "number": 95,
+  "category": "casual",
+  "name_tr": "Oyun 095",
+  "name_en": "Game 095",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_096",
+  "number": 96,
+  "category": "arcade",
+  "name_tr": "Oyun 096",
+  "name_en": "Game 096",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_097",
+  "number": 97,
+  "category": "puzzle",
+  "name_tr": "Oyun 097",
+  "name_en": "Game 097",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_098",
+  "number": 98,
+  "category": "reflex",
+  "name_tr": "Oyun 098",
+  "name_en": "Game 098",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_099",
+  "number": 99,
+  "category": "strategy",
+  "name_tr": "Oyun 099",
+  "name_en": "Game 099",
+  "in_v1": false,
+  "scene": ""
+ },
+ {
+  "id": "game_100",
+  "number": 100,
+  "category": "casual",
+  "name_tr": "Oyun 100",
+  "name_en": "Game 100",
+  "in_v1": false,
+  "scene": ""
+ }
+]

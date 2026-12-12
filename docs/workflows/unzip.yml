@@ -1,0 +1,33 @@
+name: Unzip project
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "novagames.zip"
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip
+        run: |
+          unzip -oq novagames.zip
+          cp -r novagames/. .
+          rm -rf novagames novagames.zip
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add -A
+          git commit -m "Proje dosyaları güncellendi" || echo "degisiklik yok"
+          git push
+      - name: Start web build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run build-web.yml
