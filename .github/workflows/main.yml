@@ -1,0 +1,45 @@
+
+name: Unzip project
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "novagames.zip"
+      - ".github/workflows/main.yml"
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Unzip project
+        run: |
+          mkdir extracted
+          unzip -oq novagames.zip -d extracted
+
+          if [ -d extracted/novagames ]; then
+            cp -a extracted/novagames/. .
+          else
+            cp -a extracted/. .
+          fi
+
+          rm -rf extracted novagames.zip
+
+      - name: Commit files
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add -A
+          git commit -m "NOVAGAMES project files" || echo "No changes"
+          git push
+
+      - name: Start web build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run build-web.yml || echo "Web workflow not ready yet"
